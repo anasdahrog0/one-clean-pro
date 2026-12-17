@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The last-run strip: soft corners so it does not read as a hard band across the list. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/banner" />
+    <corners android:radius="20dp" />
+</shape>

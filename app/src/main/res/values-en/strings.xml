@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="en">
+
+    <string name="app_name">One Clean Pro</string>
+    <string name="service_label">One Clean Pro — cache cleaning</string>
+    <string name="accessibility_description">One Clean Pro uses this to tap \"Clear cache\" inside the system settings for you. The service reads system settings screens only, and runs only while cleaning.</string>
+
+    <!-- tabs -->
+    <string name="tab_clean">Clean</string>
+    <string name="cache_perm_title">Reading cache sizes</string>
+    <string name="cache_perm_body">Android does not let any app read another app cache size unless you turn on \"Usage access\". That permission reads sizes only. It does not read app contents or what you use.</string>
+    <string name="cache_perm_on">The permission is on, so sizes show in the list.</string>
+    <string name="cache_perm_off">The permission is off, so we show app names without sizes.</string>
+    <string name="cache_perm_open">Open permission settings</string>
+    <string name="cache_perm_note">If you turn it off, the list goes back to names only. Nothing else changes.</string>
+    <string name="home_cache_card">%1$s %2$s (%3$s)</string>
+    <string name="app_row_excluded">Excluded, will not be cleaned</string>
+    <string name="app_row_cleaned_today">Cleaned today</string>
+    <string name="app_row_cleaned_yesterday">Cleaned yesterday</string>
+    <string name="apps_excluded_banner">%1$s excluded, will not be cleaned</string>
+    <string name="app_row_size">Cache %1$s</string>
+    <string name="apps_sort_size">Sort: biggest cache</string>
+    <string name="settings_lang_title">Language</string>
+    <string name="settings_lang_note">Only the app screens change. The system button names the app looks for stay in the phone language, so cleaning keeps working.</string>
+    <string name="settings_theme_title">Appearance</string>
+    <string name="lang_ar_label">عربي</string>
+    <string name="lang_en_label">English</string>
+    <string name="theme_system_label">Follow system</string>
+    <string name="theme_light_label">Light</string>
+    <string name="theme_dark_label">Dark</string>
+    <string name="settings_page_title">Settings</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- clean -->
+    <string name="clean_state_off_short">Service is off</string>
+    <string name="clean_dry_short">Dry run</string>
+    <string name="clean_storage_title">Phone storage</string>
+    <string name="clean_free_label">Free</string>
+    <string name="unit_gb">GB</string>
+    <string name="unit_mb">MB</string>
+    <string name="storage_value">%1$s %2$s</string>
+    <string name="clean_storage_total">of %1$s %2$s</string>
+    <string name="clean_enable">Turn the service on first</string>
+    <string name="clean_last">Last run %1$s</string>
+    <string name="clean_start">Start cleaning</string>
+    <string name="clean_last_none">No runs yet.</string>
+    <string name="clean_note">Cache is cleared from the system settings: we open each app page and tap \"Clear cache\" for you.</string>
+    <string name="cd_logo">App logo</string>
+
+    <!-- log -->
+
+    <string name="row_selected_apps">Selected apps</string>
+    <string name="last_run_title">Last run</string>
+    <string name="last_run_empty">No runs yet.</string>
+    <string name="last_run_meta">%1$s · %2$s</string>
+    <string name="last_run_summary">%1$s\n%2$s</string>
+    <string name="badge_dry">Dry</string>
+    <string name="badge_real">Clean</string>
+    <string name="action_show">Show</string>
+    <string name="action_hide">Hide</string>
+
+    <!-- settings -->
+    <string name="settings_perm_title">Accessibility permission</string>
+    <string name="settings_perm_body">Android does not let an app clear another app cache. So One Clean Pro uses the accessibility service: it reads only the system settings screen in front of you, and taps \"Clear cache\" for you. The service never acts on its own, and runs only while cleaning.</string>
+    <string name="settings_perm_on">Service is on</string>
+    <string name="settings_perm_off">Service is off</string>
+    <string name="settings_perm_open">Open accessibility settings</string>
+    <string name="settings_perm_note">Pick One Clean Pro, turn it on, then come back. Cleaning never starts on its own: you pick the apps and press Start, and you can stop at any time.</string>
+    <string name="settings_dry_title">Dry run</string>
+    <string name="settings_dry_body">It reaches the clear button and stops before tapping. Turn it on if the app starts behaving oddly.</string>
+    <string name="settings_apps_title">Apps</string>
+    <string name="settings_apps_hint">These are the apps cleaned every time. Long press an app to exclude it.</string>
+    <string name="settings_select_all">Select all</string>
+    <string name="settings_clear_all">Clear selection</string>
+    <string name="settings_selected">Selected: %1$s</string>
+    <string name="settings_about_title">How it works</string>
+    <string name="settings_about_body">Android does not let an ordinary app clear another app cache. The only way is for someone to tap \"Clear cache\" inside the system settings. One Clean Pro does that: it opens each app settings page, finds the button, taps it, then moves to the next app.</string>
+    <string name="settings_fragile_title">This is fragile, and we say so plainly</string>
+    <string name="settings_fragile_body">All of this depends on how OPPO settings screens (ColorOS) look. If an update moves or renames the button, the app may stop working. If that happens, turn on \"Dry run\" and send us the run log so we can see what changed.</string>
+    <string name="settings_not_title">What the app does not do</string>
+    <string name="settings_not_body">It does not delete your photos, your files or app data. It does not clear the cache itself; it only taps the official button.</string>
+    <string name="settings_privacy_title">Privacy</string>
+    <string name="settings_privacy_body">No internet permission, no ads, no analytics, and nothing leaves the phone. The run log stays on the device.</string>
+    <string name="share_app">Share the app</string>
+    <string name="share_app_action">Share</string>
+    <string name="share_text">One Clean Pro %1$s — an Android cache cleaner that clears cache from the system settings themselves.</string>
+    <string name="share_failed">Could not prepare the file to share right now. Try again.</string>
+    <string name="settings_version">Version %1$s</string>
+
+    <!-- run -->
+    <string name="overlay_count">%1$s / %2$s</string>
+    <string name="overlay_time">Time %1$s</string>
+    <string name="overlay_cancel">Cancel</string>
+    <string name="overlay_close">Close</string>
+    <string name="overlay_perm_title">A small window over other apps</string>
+    <string name="overlay_perm_body">So you can see which app it is on, how long it has been running, and stop it at any moment without coming back to the app, One Clean Pro needs the "Display over other apps" permission. The window is small, at the top of the screen, appears only while cleaning, and closes by itself when the run ends. If you would rather not, cleaning still works and the app screen shows the progress.</string>
+    <string name="overlay_perm_allow">Allow</string>
+    <string name="overlay_perm_skip">Not now, carry on without it</string>
+    <string name="run_title">Cleaning</string>
+    <string name="run_current_label">Working on</string>
+    <string name="run_counter">%1$s of %2$s</string>
+    <string name="run_stop">Stop</string>
+    <string name="run_starting">Looking for the button…</string>
+    <string name="run_log_title">Run log</string>
+    <string name="run_dry_banner">Dry run is on: no clear button will be tapped.</string>
+    <string name="run_done_title">Done</string>
+    <string name="run_stopped_title">Stopped</string>
+    <string name="run_failed_title">Something went wrong</string>
+    <string name="run_free_now">Free now: %1$s</string>
+    <string name="run_close">OK</string>
+    <string name="run_service_missing">The service is not ready. Open Settings, turn on accessibility, then try again.</string>
+
+    <string name="phase_opening">Opening the app settings</string>
+    <string name="phase_finding_storage">Looking for \"Storage\"</string>
+    <string name="phase_finding_button">Looking for the clear button</string>
+    <string name="phase_tapping">Tapping clear</string>
+    <string name="phase_next">Next app</string>
+    <string name="phase_dry_found">Dry run: found the button and stopped</string>
+
+    <plurals name="selected_apps">
+        <item quantity="zero">No apps selected</item>
+        <item quantity="one">One app</item>
+        <item quantity="two">Two apps</item>
+        <item quantity="few">%1$s apps</item>
+        <item quantity="many">%1$s apps</item>
+        <item quantity="other">%1$s apps</item>
+    </plurals>
+
+    <plurals name="cleared_apps">
+        <item quantity="zero">Nothing was cleaned.</item>
+        <item quantity="one">Cache cleared for one app.</item>
+        <item quantity="two">Cache cleared for two apps.</item>
+        <item quantity="few">Cache cleared for %1$s apps.</item>
+        <item quantity="many">Cache cleared for %1$s apps.</item>
+        <item quantity="other">Cache cleared for %1$s apps.</item>
+    </plurals>
+
+    <plurals name="stopped_apps">
+        <item quantity="zero">Stopped before any app was cleaned.</item>
+        <item quantity="one">One app cleaned before it stopped.</item>
+        <item quantity="two">Two apps cleaned before it stopped.</item>
+        <item quantity="few">%1$s apps cleaned before it stopped.</item>
+        <item quantity="many">%1$s apps cleaned before it stopped.</item>
+        <item quantity="other">%1$s apps cleaned before it stopped.</item>
+    </plurals>
+
+    <plurals name="failed_apps">
+        <item quantity="zero">Could not finish, and nothing was cleaned.</item>
+        <item quantity="one">Could not finish. One app was cleaned.</item>
+        <item quantity="two">Could not finish. Two apps were cleaned.</item>
+        <item quantity="few">Could not finish. %1$s apps were cleaned.</item>
+        <item quantity="many">Could not finish. %1$s apps were cleaned.</item>
+        <item quantity="other">Could not finish. %1$s apps were cleaned.</item>
+    </plurals>
+
+    <string name="ring_free_label">Free</string>
+    <string name="action_back">Back</string>
+    <string name="home_state_ready">Ready</string>
+    <string name="ledger_state_queued">Queued</string>
+    <string name="ledger_state_current">Cleaning</string>
+    <string name="ledger_state_done">Cleaned</string>
+    <string name="ledger_state_skipped">Skipped</string>
+    <string name="ledger_empty">No apps selected. Pick them in Settings.</string>
+    <string name="settings_keep_title">Keep the service running</string>
+    <string name="settings_keep_lead">ColorOS stops the accessibility service after a while, and cleaning stops with it. Do these four once:</string>
+    <string name="settings_keep_steps">1. Settings → Apps → App management → One Clean Pro → Battery usage → Allow background activity.\n2. Same app page → Allow auto launch.\n3. Open recents, long press the app card and choose lock.\n4. Settings → Battery → turn off \"Sleep standby optimization\".</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_settings">Settings</string>
+    <string name="home_apps_open">Pick</string>
+    <string name="apps_clean_selected">Clean selected</string>
+    <string name="home_row_used">Used: %1$s %2$s</string>
+    <string name="home_row_free">Free: %1$s %2$s</string>
+    <string name="home_last_run">Last run: %1$s — %2$s</string>
+    <string name="home_subtitle">Dashboard</string>
+    <string name="home_storage_title">Storage</string>
+    <string name="home_ring_label">used</string>
+    <string name="home_ring_caption">Internal storage</string>
+    <string name="home_row_cache_label">CACHE</string>
+    <string name="cache_perm_off_short">Not available</string>
+    <string name="cache_value_not_measured">Not measured</string>
+    <string name="cache_calculating">Measuring cache…</string>
+    <string name="cache_needs_access">Not measured yet. Tap to grant "Usage access".</string>
+    <string name="cache_unsupported">This device does not provide cache sizes.</string>
+    <string name="cache_none_selected">No apps chosen yet.</string>
+    <string name="cache_value_unavailable">Unavailable</string>
+    <string name="home_manage">Manage</string>
+    <string name="home_large_cache_title">Large cache</string>
+    <string name="home_more">⋮</string>
+    <string name="home_row_used_label">USED</string>
+    <string name="home_row_free_label">FREE</string>
+    <string name="apps_search_hint">Search apps</string>
+    <string name="apps_sort_name">Sort: name</string>
+    <string name="apps_sort_selected">Sort: selected first</string>
+    <string name="apps_subtitle">Apps with cache</string>
+    <plurals name="apps_banner">
+        <item quantity="zero">Last run: nothing was cleaned</item>
+        <item quantity="one">Last run: one app cleaned</item>
+        <item quantity="two">Last run: two apps cleaned</item>
+        <item quantity="few">Last run: %1$s apps cleaned</item>
+        <item quantity="many">Last run: %1$s apps cleaned</item>
+        <item quantity="other">Last run: %1$s apps cleaned</item>
+    </plurals>
+    <string name="apps_empty_search">No app with that name.</string>
+    <plurals name="cleaned_days_ago">
+        <item quantity="zero">Cleaned today</item>
+        <item quantity="one">Cleaned yesterday</item>
+        <item quantity="two">Cleaned 2 days ago</item>
+        <item quantity="few">Cleaned %s days ago</item>
+        <item quantity="many">Cleaned %s days ago</item>
+        <item quantity="other">Cleaned %s days ago</item>
+    </plurals>
+    <plurals name="large_cache_apps">
+        <item quantity="zero">No apps</item>
+        <item quantity="one">One app</item>
+        <item quantity="two">Two apps</item>
+        <item quantity="few">%s apps</item>
+        <item quantity="many">%s apps</item>
+        <item quantity="other">%s apps</item>
+    </plurals>
+    <string name="cache_total_label">Total cache</string>
+    <string name="cache_detail_empty">No app holds any cache.</string>
+    <string name="cache_detail_note">%1$s apps</string>
+    <string name="cache_grant">Grant "Usage access"</string>
+</resources>

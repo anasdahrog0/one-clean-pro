@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#4DD0E1</color>
+    <color name="accent_soft">#10333A</color>
+    <color name="on_accent">#06232A</color>
+    <color name="header">#1C1C1C</color>
+    <color name="bg">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="text_primary">#ECECEC</color>
+    <color name="text_secondary">#A0A0A0</color>
+    <color name="outline">#2E2E2E</color>
+    <color name="ripple">#334DD0E1</color>
+    <color name="icon_bg">#4DD0E1</color>
+    <color name="transparent">#00000000</color>
+    <color name="dot_cache">#FFCA28</color>
+    <color name="dot_used">#EF5350</color>
+    <color name="dot_free">#42A5F5</color>
+    <color name="banner">#3A2130</color>
+    <color name="banner_text">#F3B6CE</color>
+    <color name="ring_track">#2E2E2E</color>
+</resources>

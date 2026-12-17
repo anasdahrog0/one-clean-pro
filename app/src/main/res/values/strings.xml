@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="ar">
+
+    <string name="app_name">One Clean Pro</string>
+    <string name="service_label">One Clean Pro — تنظيف ذاكرة التخزين المؤقت</string>
+    <string name="accessibility_description">تستخدمها One Clean Pro للضغط على زر «مسح ذاكرة التخزين المؤقت» داخل إعدادات النظام نيابةً عنك. لا تقرأ الخدمة إلا شاشات إعدادات النظام، ولا تعمل إلا أثناء التنظيف.</string>
+
+    <!-- tabs -->
+    <string name="tab_clean">تنظيف</string>
+    <string name="cache_perm_title">قراءة أحجام ذاكرة التخزين المؤقت</string>
+    <string name="cache_perm_body">لا يسمح أندرويد لأي تطبيق بمعرفة حجم ذاكرة التخزين المؤقت لتطبيق آخر إلا إذا فعّلت له صلاحية «إمكانية الوصول للاستخدام». تقرأ هذه الصلاحية الأحجام فقط، ولا تقرأ محتوى التطبيقات ولا تعرف ما تستخدمه.</string>
+    <string name="cache_perm_on">الصلاحية مفعّلة، والأحجام ظاهرة في القائمة.</string>
+    <string name="cache_perm_off">الصلاحية غير مفعّلة، لذلك نعرض أسماء التطبيقات دون أحجام.</string>
+    <string name="cache_perm_open">فتح إعدادات الصلاحية</string>
+    <string name="cache_perm_note">إذا أوقفتها، تعود القائمة إلى الأسماء فقط. لا يتغير شيء آخر.</string>
+    <string name="home_cache_card">%1$s %2$s (%3$s)</string>
+    <string name="app_row_excluded">مستثنى، لن يُنظَّف</string>
+    <string name="app_row_cleaned_today">نُظِّف اليوم</string>
+    <string name="app_row_cleaned_yesterday">نُظِّف أمس</string>
+    <string name="apps_excluded_banner">%1$s مستثنى، لن يُنظَّف</string>
+    <string name="app_row_size">ذاكرة التخزين المؤقت %1$s</string>
+    <string name="apps_sort_size">الترتيب: الأكبر ذاكرةً</string>
+    <string name="settings_lang_title">اللغة</string>
+    <string name="settings_lang_note">تتغير الواجهة فقط. أما أسماء أزرار النظام التي يبحث عنها التطبيق فتبقى بلغة الجهاز، حتى يعمل التنظيف.</string>
+    <string name="settings_theme_title">المظهر</string>
+    <string name="lang_ar_label">العربية</string>
+    <string name="lang_en_label">English</string>
+    <string name="theme_system_label">حسب النظام</string>
+    <string name="theme_light_label">فاتح</string>
+    <string name="theme_dark_label">غامق</string>
+    <string name="settings_page_title">الإعدادات</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <!-- clean -->
+    <string name="clean_state_off_short">الخدمة غير مفعّلة</string>
+    <string name="clean_dry_short">وضع التجربة</string>
+    <string name="clean_storage_title">مساحة الجهاز</string>
+    <string name="clean_free_label">المتاح</string>
+    <string name="unit_gb">جيجا</string>
+    <string name="unit_mb">ميجا</string>
+    <string name="storage_value">%1$s %2$s</string>
+    <string name="clean_storage_total">من أصل %1$s %2$s</string>
+    <string name="clean_enable">فعّل الخدمة أولًا</string>
+    <string name="clean_last">آخر تشغيل %1$s</string>
+    <string name="clean_start">ابدأ التنظيف</string>
+    <string name="clean_last_none">لا يوجد تشغيل بعد.</string>
+    <string name="clean_note">تُزال ذاكرة التخزين المؤقت من إعدادات النظام: نفتح صفحة كل تطبيق ونضغط «مسح ذاكرة التخزين المؤقت» نيابةً عنك.</string>
+    <string name="cd_logo">شعار التطبيق</string>
+
+    <!-- log -->
+
+    <string name="row_selected_apps">التطبيقات المختارة</string>
+    <string name="last_run_title">آخر تشغيل</string>
+    <string name="last_run_empty">لا يوجد تشغيل بعد.</string>
+    <string name="last_run_meta">%1$s · %2$s</string>
+    <string name="last_run_summary">%1$s\n%2$s</string>
+    <string name="badge_dry">تجربة</string>
+    <string name="badge_real">تنظيف</string>
+    <string name="action_show">عرض</string>
+    <string name="action_hide">إخفاء</string>
+
+    <!-- settings -->
+    <string name="settings_perm_title">صلاحية إمكانية الوصول</string>
+    <string name="settings_perm_body">لا يسمح أندرويد لتطبيق بمسح ذاكرة التخزين المؤقت لتطبيق آخر. لذلك تستخدم One Clean Pro خدمة إمكانية الوصول: تقرأ الشاشة المعروضة داخل إعدادات النظام فقط، وتضغط زر «مسح ذاكرة التخزين المؤقت» نيابةً عنك. لا تفعل الخدمة شيئًا من تلقاء نفسها، ولا تعمل إلا أثناء التنظيف.</string>
+    <string name="settings_perm_on">الخدمة مفعّلة</string>
+    <string name="settings_perm_off">الخدمة غير مفعّلة</string>
+    <string name="settings_perm_open">فتح إعدادات إمكانية الوصول</string>
+    <string name="settings_perm_note">اختر One Clean Pro وشغّلها ثم عُد. لا يبدأ التنظيف من تلقاء نفسه: أنت من يختار التطبيقات ويضغط «ابدأ التنظيف»، ويمكنك الإيقاف في أي وقت.</string>
+    <string name="settings_dry_title">وضع التجربة</string>
+    <string name="settings_dry_body">يصل إلى زر المسح ويتوقف قبل الضغط عليه. شغّله إذا بدأ التطبيق يتصرف بشكل غريب.</string>
+    <string name="settings_apps_title">التطبيقات</string>
+    <string name="settings_apps_hint">هذه هي التطبيقات التي ستُنظَّف في كل مرة. اضغط مطوّلًا على تطبيق لاستثنائه.</string>
+    <string name="settings_select_all">اختيار الكل</string>
+    <string name="settings_clear_all">إلغاء الاختيار</string>
+    <string name="settings_selected">المختار: %1$s</string>
+    <string name="settings_about_title">كيف يعمل؟</string>
+    <string name="settings_about_body">لا يسمح أندرويد لتطبيق عادي بمسح ذاكرة التخزين المؤقت لتطبيق آخر. الطريقة الوحيدة أن يضغط أحدهم زر «مسح ذاكرة التخزين المؤقت» داخل إعدادات النظام. تفعل One Clean Pro ذلك: تفتح صفحة كل تطبيق في الإعدادات، وتبحث عن الزر، وتضغط عليه، ثم تنتقل إلى التطبيق التالي.</string>
+    <string name="settings_fragile_title">هذا حل هشّ، ونقولها بصراحة</string>
+    <string name="settings_fragile_body">يعتمد العمل كله على شكل شاشات إعدادات OPPO (ColorOS). إذا حُدِّث النظام وتغيّر مكان الزر أو اسمه، فقد يتوقف التطبيق عن العمل. حينها شغّل «وضع التجربة» وأرسل لنا سجل التشغيل لنعرف ما الذي تغيّر.</string>
+    <string name="settings_not_title">ما لا يفعله التطبيق</string>
+    <string name="settings_not_body">لا يمسح صورك ولا ملفاتك ولا بيانات التطبيقات. لا يمسح ذاكرة التخزين المؤقت بنفسه، بل يضغط الزر الرسمي فقط.</string>
+    <string name="settings_privacy_title">الخصوصية</string>
+    <string name="settings_privacy_body">لا صلاحية إنترنت، ولا إعلانات، ولا تحليلات، ولا شيء يخرج من الجهاز. يُحفظ سجل التشغيل على الجهاز فقط.</string>
+    <string name="share_app">مشاركة التطبيق</string>
+    <string name="share_app_action">مشاركة</string>
+    <string name="share_text">One Clean Pro %1$s — منظّف ذاكرة التخزين المؤقت لأندرويد، يزيلها من إعدادات النظام نفسها.</string>
+    <string name="share_failed">لا يمكن تجهيز الملف للمشاركة الآن. حاول مرة أخرى.</string>
+    <string name="settings_version">الإصدار %1$s</string>
+
+    <!-- run -->
+    <string name="overlay_count">%1$s / %2$s</string>
+    <string name="overlay_time">الوقت %1$s</string>
+    <string name="overlay_cancel">إلغاء</string>
+    <string name="overlay_close">إغلاق</string>
+    <string name="overlay_perm_title">نافذة صغيرة فوق التطبيقات</string>
+    <string name="overlay_perm_body">لكي ترى رقم التطبيق والوقت المنقضي وتوقف التنظيف في أي لحظة دون العودة إلى التطبيق، تحتاج One Clean Pro إلى صلاحية «الظهور فوق التطبيقات». النافذة صغيرة في أعلى الشاشة، وتظهر أثناء التنظيف فقط، وتبقى حتى ينتهي التنظيف أو تغلقها بنفسك. وإن لم ترغب فيها، يعمل التنظيف عاديًا وتعرض شاشة التطبيق التقدّم.</string>
+    <string name="overlay_perm_allow">السماح</string>
+    <string name="overlay_perm_skip">ليس الآن، المتابعة بدونها</string>
+    <string name="run_title">جارٍ التنظيف</string>
+    <string name="run_current_label">يعمل على</string>
+    <string name="run_counter">%1$s من %2$s</string>
+    <string name="run_stop">إيقاف</string>
+    <string name="run_starting">جارٍ البحث عن الزر…</string>
+    <string name="run_log_title">سجل التشغيل</string>
+    <string name="run_dry_banner">وضع التجربة مفعّل: لن يُضغط أي زر مسح.</string>
+    <string name="run_done_title">انتهى</string>
+    <string name="run_stopped_title">تم الإيقاف</string>
+    <string name="run_failed_title">حدثت مشكلة</string>
+    <string name="run_free_now">المتاح الآن: %1$s</string>
+    <string name="run_close">حسنًا</string>
+    <string name="run_service_missing">الخدمة غير جاهزة. افتح الإعدادات وفعّل إمكانية الوصول، ثم حاول مرة أخرى.</string>
+
+    <string name="phase_opening">جارٍ فتح إعدادات التطبيق</string>
+    <string name="phase_finding_storage">جارٍ البحث عن «التخزين»</string>
+    <string name="phase_finding_button">جارٍ البحث عن زر المسح</string>
+    <string name="phase_tapping">جارٍ الضغط على المسح</string>
+    <string name="phase_next">التطبيق التالي</string>
+    <string name="phase_dry_found">وضع التجربة: تم العثور على الزر والتوقف</string>
+
+    <plurals name="selected_apps">
+        <item quantity="zero">لا توجد تطبيقات مختارة</item>
+        <item quantity="one">تطبيق واحد</item>
+        <item quantity="two">تطبيقان</item>
+        <item quantity="few">%1$s تطبيقات</item>
+        <item quantity="many">%1$s تطبيقًا</item>
+        <item quantity="other">%1$s تطبيق</item>
+    </plurals>
+
+    <plurals name="cleared_apps">
+        <item quantity="zero">لم يُنظَّف شيء.</item>
+        <item quantity="one">نُظِّفت ذاكرة التخزين المؤقت لتطبيق واحد.</item>
+        <item quantity="two">نُظِّفت ذاكرة التخزين المؤقت لتطبيقين.</item>
+        <item quantity="few">نُظِّفت ذاكرة التخزين المؤقت لـ %1$s تطبيقات.</item>
+        <item quantity="many">نُظِّفت ذاكرة التخزين المؤقت لـ %1$s تطبيقًا.</item>
+        <item quantity="other">نُظِّفت ذاكرة التخزين المؤقت لـ %1$s تطبيق.</item>
+    </plurals>
+
+    <plurals name="stopped_apps">
+        <item quantity="zero">تم الإيقاف قبل تنظيف أي تطبيق.</item>
+        <item quantity="one">نُظِّف تطبيق واحد قبل الإيقاف.</item>
+        <item quantity="two">نُظِّف تطبيقان قبل الإيقاف.</item>
+        <item quantity="few">نُظِّف %1$s تطبيقات قبل الإيقاف.</item>
+        <item quantity="many">نُظِّف %1$s تطبيقًا قبل الإيقاف.</item>
+        <item quantity="other">نُظِّف %1$s تطبيق قبل الإيقاف.</item>
+    </plurals>
+
+    <plurals name="failed_apps">
+        <item quantity="zero">لم أتمكن من المتابعة، ولم يُنظَّف شيء.</item>
+        <item quantity="one">لم أتمكن من المتابعة. نُظِّف تطبيق واحد.</item>
+        <item quantity="two">لم أتمكن من المتابعة. نُظِّف تطبيقان.</item>
+        <item quantity="few">لم أتمكن من المتابعة. نُظِّف %1$s تطبيقات.</item>
+        <item quantity="many">لم أتمكن من المتابعة. نُظِّف %1$s تطبيقًا.</item>
+        <item quantity="other">لم أتمكن من المتابعة. نُظِّف %1$s تطبيق.</item>
+    </plurals>
+
+    <string name="ring_free_label">المتاح</string>
+    <string name="action_back">رجوع</string>
+    <string name="home_state_ready">جاهز</string>
+    <string name="ledger_state_queued">في الانتظار</string>
+    <string name="ledger_state_current">قيد التنظيف</string>
+    <string name="ledger_state_done">تم التنظيف</string>
+    <string name="ledger_state_skipped">تم تخطيه</string>
+    <string name="ledger_empty">لا توجد تطبيقات مختارة. اختر من الإعدادات.</string>
+    <string name="settings_keep_title">أبقِ الخدمة قيد التشغيل</string>
+    <string name="settings_keep_lead">يوقف ColorOS خدمة إمكانية الوصول من تلقاء نفسه بعد فترة، وعندها لا يكتمل التنظيف. نفّذ الخطوات الأربع مرة واحدة:</string>
+    <string name="settings_keep_steps">١. الإعدادات ← التطبيقات ← إدارة التطبيقات ← One Clean Pro ← استهلاك البطارية ← السماح بالنشاط في الخلفية.\n٢. صفحة التطبيق نفسها ← السماح بالتشغيل التلقائي.\n٣. افتح التطبيقات الأخيرة، واضغط مطوّلًا على بطاقة التطبيق واختر القفل.\n٤. الإعدادات ← البطارية ← أوقف «تحسين وضع الاستعداد».</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_apps">التطبيقات</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="home_apps_open">اختيار</string>
+    <string name="apps_clean_selected">نظّف المختار</string>
+    <string name="home_row_used">المستخدم: %1$s %2$s</string>
+    <string name="home_row_free">المتاح: %1$s %2$s</string>
+    <string name="home_last_run">آخر تشغيل: %1$s — %2$s</string>
+    <string name="home_subtitle">لوحة التحكم</string>
+    <string name="home_storage_title">التخزين</string>
+    <string name="home_ring_label">مستخدم</string>
+    <string name="home_ring_caption">الذاكرة الداخلية</string>
+    <string name="home_row_cache_label">ذاكرة التخزين المؤقت</string>
+    <string name="cache_perm_off_short">غير متاح</string>
+    <string name="cache_value_not_measured">لم تُحسب</string>
+    <string name="cache_calculating">جارٍ حساب ذاكرة التخزين المؤقت…</string>
+    <string name="cache_needs_access">لم تُحسب بعد. اضغط لمنح صلاحية «إمكانية الوصول للاستخدام».</string>
+    <string name="cache_unsupported">هذا الجهاز لا يوفّر قياس ذاكرة التخزين المؤقت.</string>
+    <string name="cache_none_selected">لم تختر تطبيقات بعد.</string>
+    <string name="cache_value_unavailable">غير متاح</string>
+    <string name="home_manage">إدارة</string>
+    <string name="home_large_cache_title">ذاكرة تخزين مؤقت كبيرة</string>
+    <string name="home_more">⋮</string>
+    <string name="home_row_used_label">المستخدم</string>
+    <string name="home_row_free_label">المتاح</string>
+    <string name="apps_search_hint">ابحث عن تطبيق</string>
+    <string name="apps_sort_name">الترتيب: الاسم</string>
+    <string name="apps_sort_selected">الترتيب: المختار أولًا</string>
+    <string name="apps_subtitle">التطبيقات التي لديها ذاكرة تخزين مؤقت</string>
+    <plurals name="apps_banner">
+        <item quantity="zero">آخر تشغيل: لم يُنظَّف شيء</item>
+        <item quantity="one">آخر تشغيل: نُظِّف تطبيق واحد</item>
+        <item quantity="two">آخر تشغيل: نُظِّف تطبيقان</item>
+        <item quantity="few">آخر تشغيل: نُظِّف %1$s تطبيقات</item>
+        <item quantity="many">آخر تشغيل: نُظِّف %1$s تطبيقًا</item>
+        <item quantity="other">آخر تشغيل: نُظِّف %1$s تطبيق</item>
+    </plurals>
+    <string name="apps_empty_search">لا يوجد تطبيق بهذا الاسم.</string>
+    <plurals name="cleaned_days_ago">
+        <item quantity="zero">نُظِّف اليوم</item>
+        <item quantity="one">نُظِّف منذ يوم</item>
+        <item quantity="two">نُظِّف منذ يومين</item>
+        <item quantity="few">نُظِّف منذ %s أيام</item>
+        <item quantity="many">نُظِّف منذ %s يومًا</item>
+        <item quantity="other">نُظِّف منذ %s يوم</item>
+    </plurals>
+    <plurals name="large_cache_apps">
+        <item quantity="zero">لا توجد تطبيقات</item>
+        <item quantity="one">تطبيق واحد</item>
+        <item quantity="two">تطبيقان</item>
+        <item quantity="few">%s تطبيقات</item>
+        <item quantity="many">%s تطبيقًا</item>
+        <item quantity="other">%s تطبيق</item>
+    </plurals>
+    <string name="cache_total_label">إجمالي ذاكرة التخزين المؤقت</string>
+    <string name="cache_detail_empty">لا توجد ذاكرة تخزين مؤقت في أي تطبيق.</string>
+    <string name="cache_detail_note">%1$s تطبيقًا</string>
+    <string name="cache_grant">منح صلاحية «إمكانية الوصول للاستخدام»</string>
+</resources>
