@@ -15,3 +15,7 @@ One Clean Pro is a cache cleaner for Android. It uses Android Accessibility to o
 Use JDK 17 and Android SDK Platform 36 with Build Tools 36.0.0. Set `ANDROID_HOME` or put `sdk.dir` in a local `local.properties` file, then run `./gradlew :app:assembleDebug`. The debug APK is written to `app/build/outputs/apk/debug/`.
 
 For a release build, run `./gradlew :app:assembleRelease` and supply your own signing configuration if needed. Do not commit local configuration, keystores, or passwords.
+
+## Licence
+
+All rights reserved for the original project code. Third-party components retain their own licences.
